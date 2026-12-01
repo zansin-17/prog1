@@ -1,0 +1,7 @@
+prog03_main.c
+$ gcc -DTEST0 prog03_main.c 正常
+$ gcc -DTEST1 prog03_main.c 異常
+
+全体でのテスト
+$ gcc -c prog03_main.c
+$ gcc -c prog03_input.c

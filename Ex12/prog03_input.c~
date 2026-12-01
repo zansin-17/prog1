@@ -1,0 +1,15 @@
+#include<stdio>
+#include<prog03.h>
+#include <stdlib.h>
+
+int input_planet(Planet)
+{
+  Planet *array;
+  FILE *fp;
+  if((fp = fopen(planet.txt,"r")) == NULL)
+    {
+      printf("file not open\n");
+      exit(1);
+    }
+  return 0;
+}

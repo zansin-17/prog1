@@ -1,0 +1,7 @@
+単体テストprog02_calc.cの場合
+$ gcc -Dtest prog02_calc.c
+$ ./a.out
+
+単体テストprog02_main.cの場合
+$ gcc -Dcal prog02_main.c
+$ ./a.out
